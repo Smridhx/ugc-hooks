@@ -190,6 +190,29 @@ Replace the words in [brackets] with your own.
 
 [See excited reactions](https://ugchookreels.com/ugc-reaction-hooks/excited)
 
+## Visual hooks to film
+
+A visual hook is what people see in the first second or two, before they read or hear anything. Film one of these, then put a line from above on it.
+
+| Type | What to film |
+|---|---|
+| Reaction | A shocked face looking at a phone |
+| Reaction | A slow look sideways at the camera |
+| Movement | Drop the product onto a table |
+| Movement | Pull a cloth away to show what's under it |
+| Mess | A drawer, sink or inbox that's out of control |
+| Mess | A stain, close up, before you clean it |
+| Result first | The finished room, plate or page |
+| Result first | One tap, then the finished job |
+| Something odd | A normal object in the wrong place |
+| Something odd | An extreme close-up of a texture |
+| Made for the screen | A real comment shown above your head |
+| Made for the screen | A split screen: old way, new way |
+
+Start in the middle of the action, and cut to your product within two seconds.
+
+Stuck on the words? The free [hook generator](https://ugchookreels.com/blog/hook-generator) writes lines for your product and shows them on a clip. To work out what a creator should cost, use the [UGC rate calculator](https://ugchookreels.com/blog/ugc-rate-calculator). Neither needs a sign-up.
+
 ## Script templates
 
 **Reaction hook, 10 seconds**
