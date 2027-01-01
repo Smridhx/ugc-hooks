@@ -5,6 +5,7 @@ Opening lines for TikTok, Instagram Reels and YouTube Shorts, plus short scripts
 A hook works best when the line matches the face. Pick the feeling first, then the words.
 
 - [Hooks](#hooks)
+- [Visual hooks to film](#visual-hooks-to-film)
 - [Script templates](#script-templates)
 - [Brief for a UGC creator](#brief-for-a-ugc-creator)
 - [Before you post](#before-you-post)
